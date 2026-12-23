@@ -10,7 +10,7 @@ window.SITE = (() => {
     parade: photo('parade.webp', '山海队与各队共同入场', 'Mountain & Sea at the team parade'),
     pass: photo('control.webp', '带球突破', 'Breaking through'),
     team: photo('lineup.jpg', '队员与机器人合影', 'Squad and robots'),
-    sideline: photo('sideline.jpg', '场边观战', 'From the sidelines'),
+    sideline: photo('sideline.png', '场边观战', 'From the sidelines'),
     arena: photo('arena.webp', '山海队与校旗、院旗', 'The team with the university and college flags'),
     korea: photo('incheon.webp', 'RoboCup 仁川颁奖现场', 'RoboCup awards in Incheon'),
     league: photo('league-2025.webp', 'RoboLeague 全国亚军', 'RoboLeague national runners-up'),
